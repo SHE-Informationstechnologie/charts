@@ -1,6 +1,10 @@
 ---
 opensearch-cluster:
   enabled: true
+
+  # -- API group of the rendered CRs. opensearch-k8s-operator >= 3.0 rejects creating or changing
+  # opensearch.opster.io resources, so keep this at opensearch.org.
+  apiGroup: opensearch.org
   # Default values for opensearch-cluster.
   # This is a YAML-formatted file.
   # Declare variables to be passed into your templates.

@@ -1,6 +1,6 @@
 # opensearch-cluster
 
-![Version: 1.1.0](https://img.shields.io/badge/Version-1.1.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.8.0](https://img.shields.io/badge/AppVersion-2.8.0-informational?style=flat-square)
+![Version: 1.1.0](https://img.shields.io/badge/Version-1.2.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.8.0](https://img.shields.io/badge/AppVersion-3.0.14-informational?style=flat-square)
 
 A Helm chart which deploys a Opensearch cluster manifests and its configuation
 
@@ -8,7 +8,7 @@ A Helm chart which deploys a Opensearch cluster manifests and its configuation
 
 | Repository | Name | Version |
 |------------|------|---------|
-| https://opensearch-project.github.io/opensearch-k8s-operator/ | opensearch-cluster | 3.1.0 |
+| https://opensearch-project.github.io/opensearch-k8s-operator/ | opensearch-cluster | 3.3.5 |
 
 ## Values
 

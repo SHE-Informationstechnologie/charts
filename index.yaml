@@ -1116,6 +1116,22 @@ entries:
   opensearch-cluster:
   - apiVersion: v2
     appVersion: 3.0.14
+    created: "2026-12-09T10:44:56.632541813Z"
+    dependencies:
+    - condition: opensearch-cluster.enabled
+      name: opensearch-cluster
+      repository: https://opensearch-project.github.io/opensearch-k8s-operator/
+      version: 3.3.5
+    description: A Helm chart which deploys a Opensearch cluster manifests and its
+      configuation
+    digest: fef83c692122e86361592b2301c3295dc8e244b5780c02826c79a6a74a57252a
+    name: opensearch-cluster
+    type: application
+    urls:
+    - https://github.com/SHE-Informationstechnologie/charts/releases/download/opensearch-cluster-1.2.1/opensearch-cluster-1.2.1.tgz
+    version: 1.2.1
+  - apiVersion: v2
+    appVersion: 3.0.14
     created: "2026-12-08T18:35:50.516558748Z"
     dependencies:
     - condition: opensearch-cluster.enabled
@@ -2519,4 +2535,4 @@ entries:
     urls:
     - https://github.com/SHE-Informationstechnologie/charts/releases/download/she-sso-0.0.2/she-sso-0.0.2.tgz
     version: 0.0.2
-generated: "2026-12-08T18:35:50.518696335Z"
+generated: "2026-12-09T10:44:56.632809545Z"
